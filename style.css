@@ -1,0 +1,67 @@
+.tabla-button, .volver-button {
+  display: inline-block;
+  margin: 10px 0;
+  padding: 10px 15px;
+  background-color: #007bff;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.tabla-button:hover, .volver-button:hover {
+  background-color: #0056b3;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.search-container {
+  position: relative;
+}
+
+#search-input {
+  padding: 8px 30px 8px 10px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+.search-icon {
+  position: absolute;
+  right: 10px;
+  top: 8px;
+  pointer-events: none;
+}
+
+.tabla-equipos {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.tabla-equipos th, .tabla-equipos td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: left;
+}
+
+.tabla-equipos tr:hover {
+  background-color: #f1f1f1;
+}
+
+.jugadores-container {
+  margin-top: 30px;
+}
+
+.hidden {
+  display: none;
+}
+
+a.equipo-link {
+  color: #007bff;
+  cursor: pointer;
+  text-decoration: underline;
+}

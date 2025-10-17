@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Tabla de Posiciones - URBA</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <a href="index.html" class="back-button">Página principal</a>
+      <div class="search-container">
+        <input type="text" id="search-input" placeholder="Buscar equipo...">
+        <span class="search-icon">🔍</span>
+      </div>
+    </header>
+
+    <h1>Tabla de Posiciones - Top 12</h1>
+    <table class="tabla-equipos">
+      <thead>
+        <tr>
+          <th>Posición</th>
+          <th>Equipo</th>
+        </tr>
+      </thead>
+      <tbody id="tabla-cuerpo">
+        
+      </tbody>
+    </table>
+
+    <div id="jugadores-container" class="jugadores-container hidden">
+      <h2>Jugadores de <span id="equipo-nombre"></span></h2>
+      <ul id="lista-jugadores"></ul>
+    </div>
+  </div>
+
+  <script src="tabla.js"></script>
+</body>
+</html>
